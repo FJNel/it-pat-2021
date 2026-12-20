@@ -20,11 +20,12 @@ I wrote the School Portal System for my Grade 10 IT PAT. A learner can calculate
 
 ## Running the Program
 
-1. Open [frmLogin_p.dproj](frmLogin_p.dproj) in Delphi 2010 on Windows. Keep `imgHide.jpg` and `imgShow.jpg` in the working directory for the password controls.
-2. Open the `dmUserLogin_u` data module and select `conUserDatabase`. The connection now uses a relative path. In **ConnectionString**, browse to `UserLoginE.mdb` in the project folder and select **Test Connection**.
-3. Set **Active** to `True` on `tblData`, then build and run the project.
-4. Log in with one of the accounts below. You can also register a learner or teacher with a unique username of up to 30 characters without spaces.
-5. Choose **One Time Pin** or **Text Captcha**. For the PIN, look up each of the six letters on the keypad picture and type the corresponding six digits. For the CAPTCHA, type the letters in the image. As the administrator, you can enter `Y` when asked to skip this step.
+[Download School Portal System for Windows (ZIP)](https://github.com/FJNel/it-pat-2021/releases/download/v1.0.0/School-Portal-System-Windows.zip)
+
+1. Extract the whole ZIP to a folder you can write to. You don't need Delphi.
+2. Open `frmLogin_p.exe` from that folder. Keep `UserLoginE.mdb` and the other files alongside it.
+3. Log in with one of the accounts below. You can also register a learner or teacher with a unique username of up to 30 characters without spaces.
+4. Choose **One Time Pin** or **Text Captcha**. For the PIN, look up each of the six letters on the keypad picture and type the corresponding six digits. For the CAPTCHA, type the letters in the image. As the administrator, you can enter `Y` when asked to skip this step.
 
 ### Test accounts
 
@@ -54,6 +55,14 @@ Enter the mark you received, the total mark and the weight of each task. You can
 Select **Add learners** to enter the class results, then **Calculate Class average**. The program lists each learner's percentage above the class average.
 
 ![Beatrice Rahman’s six learners scored 59%, 55%, 87%, 43%, 67% and 78%, giving a class average of 64,83%](docs/media/image11.png)
+
+---
+
+## Building from Source
+
+1. Open [frmLogin_p.dproj](frmLogin_p.dproj) in Delphi 2010 on Windows. Keep `imgHide.jpg` and `imgShow.jpg` in the working directory for the password controls.
+2. Open the `dmUserLogin_u` data module and select `conUserDatabase`. The connection uses `UserLoginE.mdb` in the project folder. Keep the path relative if you move the project.
+3. Set **Active** to `True` on `tblData`, then build and run the project.
 
 ---
 
