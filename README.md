@@ -14,7 +14,9 @@
 
 I wrote the School Portal System for my Grade 10 IT PAT. A learner can calculate a weighted average for a subject and a teacher can calculate the average for a class. I also added an administrator account so that I could view the log files and test both screens.
 
-[Project documentation (Markdown version of the Word and PDF report)](docs/documentation.md) · [Word document](IT%20PAT%202021%20Documentation.docx) · [PDF](IT%20PAT%202021%20Documentation.pdf)
+[Application guide](docs/application-guide.md) · [Sample logs](docs/sample-logs.md) · [Project report](docs/documentation.md) · [All documentation](docs/README.md)
+
+[Word document](IT%20PAT%202021%20Documentation.docx) · [PDF](IT%20PAT%202021%20Documentation.pdf)
 
 ---
 

@@ -4,7 +4,7 @@ Cybersecurity – Code generation, Grade 10, Johan Nel, Hoërskool Secunda
 
 This is the Markdown edition of the same 2021 report submitted in Word and PDF. I’ve kept the original planning diagrams and screenshots. The registration form changed after I drew them. The screenshots show the test accounts I used at the time. You can log in with the [test accounts](../README.md#test-accounts) and try each screen.
 
-[Word document](../IT%20PAT%202021%20Documentation.docx) · [PDF](../IT%20PAT%202021%20Documentation.pdf)
+[User guide](application-guide.md) · [Word document](../IT%20PAT%202021%20Documentation.docx) · [PDF](../IT%20PAT%202021%20Documentation.pdf)
 
 - [Define the task](#define-the-task)
 - [User requirements](#user-requirements)
@@ -913,11 +913,17 @@ Text files will also be used as ‘log’ files. These files will store everythi
 
 I created three profiles to test the program. The learner can calculate a subject average, the teacher can calculate a class average and the administrator can view the logs. I used randomly generated names and dates of birth for the learner and teacher.
 
-| Role | Username | Name | Sample date of birth | What I tested |
-| --- | --- | --- | --- | --- |
-| Learner | MolL2006ain | Molly Bain | 2006/12/09 | The three tasks counted 50%, 40% and 10% towards Molly’s final mark of 77%. |
-| Teacher | BeaT1985man | Beatrice Rahman | 1985/02/24 | The six learners in IT Gr10 averaged 64,83%. |
-| Administrator | PortalAdmin | Johan Nel | 1990/06/14 | I opened the log for 15 October 2021 at 15h31 to check which forms I’d opened. |
+The [Access database](../UserLoginE.mdb) stores these profiles in `tblData`. The `User_Type` field determines which panel opens after verification.
+
+| Username | Password | First_Name | Last_Name | Birth_Date | User_Type |
+| --- | --- | --- | --- | --- | --- |
+| MolL2006ain | Bain!Test42 | Molly | Bain | 2006/12/09 | L |
+| BeaT1985man | Class!Test7 | Beatrice | Rahman | 1985/02/24 | T |
+| PortalAdmin | Log!Test42 | Johan | Nel | 1990/06/14 | A |
+
+- For the **learner (L)**, the three tasks counted 50%, 40% and 10% towards Molly’s final mark of 77%.
+- As the **teacher (T)**, I entered six marks for IT Gr10 and got a class average of 64,83%.
+- As the **administrator (A)**, I opened the log for 15 October 2021 at 15h31 to check which forms I’d opened.
 
 The dates of birth and passwords are examples. The database stores the accounts. You enter the marks each time you use a calculator.
 
