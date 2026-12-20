@@ -2,7 +2,7 @@
 
 Cybersecurity – Code generation, Grade 10, Johan Nel, Hoërskool Secunda
 
-This is the Markdown edition of the same 2021 report submitted in Word and PDF. I’ve kept the original planning diagrams and screenshots. The registration form changed after I drew them. The screenshots show the test accounts I used at the time. The database and log folder in this repository start empty.
+This is the Markdown edition of the same 2021 report submitted in Word and PDF. I’ve kept the original planning diagrams and screenshots. The registration form changed after I drew them. The screenshots show the test accounts I used at the time. You can log in with the [test accounts](../README.md#test-accounts) and try each screen.
 
 [Word document](../IT%20PAT%202021%20Documentation.docx) · [PDF](../IT%20PAT%202021%20Documentation.pdf)
 
@@ -919,7 +919,9 @@ I created three profiles to test the program. The learner can calculate a subjec
 | Teacher | BeaT1985man | Beatrice Rahman | 1985/02/24 | The six learners in IT Gr10 averaged 64,83%. |
 | Administrator | PortalAdmin | Johan Nel | 1990/06/14 | I opened the log for 15 October 2021 at 15h31 to check which forms I’d opened. |
 
-The dates of birth and passwords in the report are examples. The supplied database is empty. To try the calculators yourself, register a learner or teacher account with fictional details. The database stores passwords in plain text, so use a unique test password.
+The dates of birth and passwords are examples. The database stores the accounts. You enter the marks each time you use a calculator.
+
+I recreated the [15 October 2021 log](../Logs/2021_10_15%20at%2015h31.txt) from the screenshot. To see how the program handles a CAPTCHA, load the [8 July 2023 log](../Logs/2023_07_08%20at%2013h19.txt) at `13h19`. I kept the program messages and left out the user input.
 
 ### Captcha generator links
 

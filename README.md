@@ -23,10 +23,21 @@ I wrote the School Portal System for my Grade 10 IT PAT. A learner can calculate
 1. Open [frmLogin_p.dproj](frmLogin_p.dproj) in Delphi 2010 on Windows. Keep `imgHide.jpg` and `imgShow.jpg` in the working directory for the password controls.
 2. Open the `dmUserLogin_u` data module and select `conUserDatabase`. The connection now uses a relative path. In **ConnectionString**, browse to `UserLoginE.mdb` in the project folder and select **Test Connection**.
 3. Set **Active** to `True` on `tblData`, then build and run the project.
-4. Register a new learner or teacher account. Choose a unique username of up to 30 characters without spaces and enter it on the registration form. Use the same username to log in.
-5. After logging in, choose **One Time Pin** or **Text Captcha**. For the PIN, look up each of the six letters on the keypad picture and type the corresponding six digits in the text box. For the CAPTCHA, type the letters in the image.
+4. Log in with one of the accounts below. You can also register a learner or teacher with a unique username of up to 30 characters without spaces.
+5. Choose **One Time Pin** or **Text Captcha**. For the PIN, look up each of the six letters on the keypad picture and type the corresponding six digits. For the CAPTCHA, type the letters in the image. As the administrator, you can enter `Y` when asked to skip this step.
 
-The database and log folder start empty. Both verification options run on the same computer. Use test details and a password you don't use elsewhere.
+### Test accounts
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Learner | `MolL2006ain` | `Bain!Test42` |
+| Teacher | `BeaT1985man` | `Class!Test7` |
+| Administrator | `PortalAdmin` | `Log!Test42` |
+| Other learners | `TroyDemo`, `IrmaDemo`, `AdamDemo` | `Learner!21` |
+
+To open the [sample log](Logs/2021_10_15%20at%2015h31.txt) as the administrator, select 15 October 2021, enter `15h31` and click **Load**.
+
+Use fictional details if you register. The program saves passwords in plain text in both the database and the log files.
 
 ---
 

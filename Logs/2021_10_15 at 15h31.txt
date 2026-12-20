@@ -1,0 +1,14 @@
+File created 2021/10/15 at 15:31:50
+
+
+*-*-*-*-*-*-*-*-*-*-*-*-*-*
+15:31:50	frmLogin has been activated
+15:31:50	tblData activated
+15:31:54	Register now button clicked - Taking to register form
+15:31:54	Hiding log in panel
+15:31:54	Showing register panel
+15:31:54	Caption of form changed to "Create your school account:"
+15:31:54	Updated DTP date to todays date
+15:42:04	User clicked Go Back button on register panel
+15:42:04	Showing login form
+15:42:04	Hiding register form
