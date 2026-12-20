@@ -2,7 +2,7 @@
 
 Cybersecurity – Code generation, Grade 10, Johan Nel, Hoërskool Secunda
 
-This is the Markdown edition of the same 2021 report submitted in Word and PDF. I’ve kept the original planning diagrams and screenshots. The registration form changed after I drew them. I removed the sample accounts and logs from the public copy.
+This is the Markdown edition of the same 2021 report submitted in Word and PDF. I’ve kept the original planning diagrams and screenshots. The registration form changed after I drew them. The screenshots show the test accounts I used at the time. The database and log folder in this repository start empty.
 
 [Word document](../IT%20PAT%202021%20Documentation.docx) · [PDF](../IT%20PAT%202021%20Documentation.pdf)
 
@@ -913,7 +913,13 @@ Text files will also be used as ‘log’ files. These files will store everythi
 
 I created three profiles to test the program. The learner can calculate a subject average, the teacher can calculate a class average and the administrator can view the logs. I used randomly generated names and dates of birth for the learner and teacher.
 
-The supplied database is empty. To try the calculators yourself, register a learner or teacher account with fictional details. The database stores passwords in plain text, so use a unique test password.
+| Role | Username | Name | Sample date of birth | What I tested |
+| --- | --- | --- | --- | --- |
+| Learner | MolL2006ain | Molly Bain | 2006/12/09 | The three tasks counted 50%, 40% and 10% towards Molly’s final mark of 77%. |
+| Teacher | BeaT1985man | Beatrice Rahman | 1985/02/24 | The six learners in IT Gr10 averaged 64,83%. |
+| Administrator | PortalAdmin | Johan Nel | 1990/06/14 | I opened the log for 15 October 2021 at 15h31 to check which forms I’d opened. |
+
+The dates of birth and passwords in the report are examples. The supplied database is empty. To try the calculators yourself, register a learner or teacher account with fictional details. The database stores passwords in plain text, so use a unique test password.
 
 ### Captcha generator links
 

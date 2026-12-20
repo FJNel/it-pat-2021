@@ -36,13 +36,13 @@ The database and log folder start empty. Both verification options run on the sa
 
 Enter the mark you received, the total mark and the weight of each task. You can enter up to four tasks. Their weights must add up to 100%.
 
-![Learner entering a theory test, a practical test and an informal test with weights of 50%, 40% and 10%](docs/media/image10.png)
+![Molly Bain’s theory, practical and informal tests count 50%, 40% and 10% towards her IT mark of 77%](docs/media/image10.png)
 
 ### Teacher
 
 Select **Add learners** to enter the class results, then **Calculate Class average**. The program lists each learner's percentage above the class average.
 
-![Teacher's class average screen](docs/media/image11.png)
+![Beatrice Rahman’s six learners scored 59%, 55%, 87%, 43%, 67% and 78%, giving a class average of 64,83%](docs/media/image11.png)
 
 ---
 
